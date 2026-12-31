@@ -12,8 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Extract project
-        run: unzip -o rise_os_android_source.zip
+      - name: Extract updated project
+        run: unzip -o rise_ui_v1_1.zip
 
       - uses: actions/setup-java@v4
         with:
@@ -29,5 +29,5 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: RISE-OS-APK
+          name: RISE-OS-v1.1-APK
           path: app/build/outputs/apk/debug/app-debug.apk
